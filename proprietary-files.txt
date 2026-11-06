@@ -817,7 +817,6 @@ odm/vendor/firmware/ancap64.b05
 odm/vendor/firmware/ancap64.b06
 odm/vendor/firmware/ancap64.b07
 odm/vendor/firmware/ancap64.mdt
-vendor/lib64/vendor.oplus.hardware.commondcs@1.0.so:odm/lib64/vendor.oplus.hardware.commondcs@1.0.so
 
 # Graphics (Adreno firmware)
 vendor/firmware/a615_zap.b00
