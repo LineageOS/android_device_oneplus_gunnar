@@ -62,7 +62,7 @@ PRODUCT_PACKAGES += \
 
 # Sensors
 PRODUCT_PACKAGES += \
-    sensors.oplus \
+    sensors.udfps \
     sensors.ssc_custom_flag
 
 PRODUCT_COPY_FILES += \
